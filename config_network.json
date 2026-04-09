@@ -1,0 +1,8 @@
+{
+    "wifi_ssid": "Routeur_twisy",
+    "wifi_password": "P@ssW0rdWF",
+    "use_dhcp": false,
+    "local_ip": "172.21.80.1",
+    "udp_target_ip": "172.20.80.1",
+    "udp_port": 13000
+}
